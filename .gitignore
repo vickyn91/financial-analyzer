@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.Python# Virtual environments (never commit)
+.venv/
+venv/
+ENV/
+
+# OS / editor
+.DS_Store
+
+# Streamlit / local caches
+.streamlit/secrets.toml
+
+# App-local cache (regenerable)
+market_scan_cache.json
